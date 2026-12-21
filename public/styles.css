@@ -1,0 +1,36 @@
+:root{color-scheme:dark;--bg:#11151e;--panel:#1a2130;--edge:#394459;--text:#eef2fc;--muted:#b4c0d5;--accent:#b8f478;--ink:#172305;font:16px/1.5 system-ui,sans-serif}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--text)}
+main{max-width:1060px;margin:auto;padding:34px 20px 48px}
+header{margin-bottom:26px}
+.eyebrow{margin:0;color:var(--accent);font-weight:750;letter-spacing:.17em;font-size:.8rem}
+h1{font-size:clamp(2rem,6vw,3.55rem);line-height:1.05;margin:10px 0 12px}
+h2{font-size:1.2rem;margin:0 0 1rem}
+p{margin:.55rem 0}
+.subtle,.help,.note{color:var(--muted)}
+.help,.note{font-size:.88rem}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:18px;align-items:start}
+section{padding:22px;border:1px solid var(--edge);border-radius:16px;background:var(--panel)}
+label{display:block;margin:12px 0 4px;font-weight:650}
+textarea,input,select,button{font:inherit;color:inherit}
+textarea,input,select{width:100%;min-width:0;padding:9px 11px;border:1px solid var(--edge);border-radius:8px;background:var(--bg)}
+textarea{resize:vertical}
+textarea:focus-visible,input:focus-visible,select:focus-visible,button:focus-visible,summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+button{min-height:44px;padding:7px 12px;border-radius:8px;border:1px solid var(--edge);background:var(--bg);cursor:pointer}
+button:hover{border-color:var(--accent)}
+button.primary{background:var(--accent);color:var(--ink);font-weight:750;border-color:var(--accent)}
+.split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px}
+.actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+.row{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.row h2,.filter{margin:0}
+.filter{display:flex;gap:8px;align-items:center}
+.filter select{width:auto}
+.queue{list-style:none;padding:0;margin:14px 0}
+.queue li{border-top:1px solid var(--edge);padding:12px 0}
+.post-text{white-space:pre-wrap;overflow-wrap:anywhere;margin:.45rem 0}
+.backup{border-top:1px solid var(--edge);padding-top:12px}
+details{margin-bottom:15px}
+summary{cursor:pointer}
+#feedback{font-weight:650}
+@media(max-width:700px){main{padding:24px 14px}.layout{grid-template-columns:1fr}section{padding:16px}}

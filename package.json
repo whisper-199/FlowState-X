@@ -1,8 +1,10 @@
 {
-  "name": "postflow",
-  "version": "3.0.0",
-  "description": "PostFlow – X Content Manager hosted on Vercel",
-  "dependencies": {
-    "twitter-api-v2": "^1.17.0"
+  "name": "flowstate-x",
+  "version": "3.1.0",
+  "private": true,
+  "description": "A local-first post planner for X",
+  "scripts": {
+    "start": "python3 -m http.server 8000 --bind 127.0.0.1 --directory public",
+    "test": "node --test"
   }
 }
